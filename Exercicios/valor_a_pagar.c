@@ -1,3 +1,4 @@
+//programa de descontos de quinze para dinheiro e dez para cartao
 #include<stdio.h>
 #include<stdlib.h>
 
