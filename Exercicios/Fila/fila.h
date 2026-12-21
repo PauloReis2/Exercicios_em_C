@@ -5,8 +5,8 @@ typedef struct fila fila;
 fila* memoria(void);
 void inserir(fila* f, int senha);
 int retirar(fila* f);
-int vazia(fila* f);
-int cheia(fila* f);
+int vazio(fila* f);
+int cheio(fila* f);
 void liberar(fila* f);
 
 #endif
